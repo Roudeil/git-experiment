@@ -15,3 +15,4 @@ Author: <Kouki Tsukuda>
 
 Member A: <"Tukuda">
 Member B: <"Tsuchihashi">
+Member C:<"Tsuge">
