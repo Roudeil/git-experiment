@@ -22,4 +22,8 @@ Role B : collaborator
 
 Rola A: repository owner
 
+
 Note A: second round
+
+Note B: second round
+
