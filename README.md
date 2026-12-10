@@ -4,6 +4,7 @@
 This repository is used for the Git
 experiment.
 Author: <Kouki Tsukuda>
+
 ## Functions
 - add(a,b)
 - subtract(a,b)
@@ -11,3 +12,5 @@ Author: <Kouki Tsukuda>
 - square(a)
 - divide(a,b)
 - power(a,b)
+
+Member A: <"Tukuda">
