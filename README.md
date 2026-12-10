@@ -16,3 +16,5 @@ Author: <Kouki Tsukuda>
 Member A: <"Tukuda">
 Member B: <"Tsuchihashi">
 Member C:<"Tsuge">
+
+Rola A: repository owner
