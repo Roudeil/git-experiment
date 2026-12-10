@@ -1,4 +1,4 @@
-#  Git Experiment
+#  Git Imforamatinon Science Git Experiment
 This repository is used for the Git
 experiment.
 Author: <Kouki Tsukuda>
