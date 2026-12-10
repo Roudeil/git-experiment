@@ -17,4 +17,7 @@ Member A: <"Tukuda">
 Member B: <"Tsuchihashi">
 Member C:<"Tsuge">
 
+
 Role B : collaborator
+
+Rola A: repository owner
