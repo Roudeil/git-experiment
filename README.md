@@ -14,3 +14,4 @@ Author: <Kouki Tsukuda>
 - power(a,b)
 
 Member A: <"Tukuda">
+Member B: <"Tsuchihashi">
