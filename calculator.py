@@ -22,3 +22,4 @@ if __name__ == "__main__":
     print("2 + 3 =",add(2,3))
     print("5 - 2 =",subtract(5,2))
     print("1 / 0 =",divide(1,0))
+    print("2 ** 3 =",power(2,3))
