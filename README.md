@@ -21,3 +21,5 @@ Member C:<"Tsuge">
 Role B : collaborator
 
 Rola A: repository owner
+
+Note A: second round
