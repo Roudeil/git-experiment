@@ -1,4 +1,4 @@
-#  Git Experiment
+#  Git Experiment - Version A
 This repository is used for the Git
 experiment.
 Author: <Kouki Tsukuda>
