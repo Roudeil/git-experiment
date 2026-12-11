@@ -12,7 +12,7 @@ def square(a):
 
 def divide(a,b):
     if b == 0:
-        return None
+        return "Error: division by zero"
     return a/b
 
 def power(a,b):
