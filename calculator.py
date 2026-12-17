@@ -35,6 +35,8 @@ def maximum(values):
     return max(values)
 
 def is_even(a):
+    if not a:
+        return None
     return a % 2 == 0
 
 def absolute(a):
