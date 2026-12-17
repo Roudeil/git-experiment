@@ -24,6 +24,9 @@ def mod(a,b):
 def cube(a):
     return a*a*a
 
+def maximum(values):
+    return max(values)
+
 def absolute(a):
     if a < 0:
         return -a
