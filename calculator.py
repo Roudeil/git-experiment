@@ -30,6 +30,8 @@ def absolute(a):
     return a
 
 def first(values):
+    if not values:
+        return None
     return values[0]
 
 if __name__ == "__main__":
