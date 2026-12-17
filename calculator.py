@@ -12,7 +12,7 @@ def square(a):
 
 def divide(a,b):
     if b == 0:
-        return None
+        return "Error: division by zero"
     return a/b
 
 def power(a,b):
@@ -20,6 +20,11 @@ def power(a,b):
 
 def mod(a,b):
     return a%b
+
+def average(values):
+    if not values:
+        return None
+    return sum(values)/len(values)
 
 def cube(a):
     return a*a*a
