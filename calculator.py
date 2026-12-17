@@ -19,6 +19,8 @@ def power(a,b):
     return a**b
 
 def double(a):
+    if not a:
+        return None
     return a*2
 
 def mod(a,b):
