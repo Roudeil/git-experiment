@@ -27,4 +27,4 @@ Note A: second round
 
 Note B: second round
 
-Revew target: average
+Review target: average, maximum
