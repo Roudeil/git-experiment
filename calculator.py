@@ -45,6 +45,8 @@ def first(values):
     return values[0]
 
 def is_positive(a):
+    if not a:
+        return None
     return a > 0
 
 if __name__ == "__main__":
