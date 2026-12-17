@@ -12,6 +12,7 @@ Author: <Kouki Tsukuda>
 - square(a)
 - divide(a,b)
 - power(a,b)
+- double(a)
 
 Member A: <"Tukuda">
 Member B: <"Tsuchihashi">

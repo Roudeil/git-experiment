@@ -18,6 +18,9 @@ def divide(a,b):
 def power(a,b):
     return a**b
 
+def double(a):
+    return a*2
+
 def mod(a,b):
     return a%b
 
