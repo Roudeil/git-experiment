@@ -44,6 +44,11 @@ def first(values):
         return None
     return values[0]
 
+def is_positive(a):
+    if not a:
+        return None
+    return a > 0
+
 if __name__ == "__main__":
     print("2 + 3 =",add(2,3))
     print("5 - 2 =",subtract(5,2))
